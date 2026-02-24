@@ -21,3 +21,14 @@ function func(element) {
 }
 
 func(document.body);
+
+// 監視対象の子要素追加を監視
+const callback = (mutationsList, observer) => {
+    func(document.body);
+};
+
+const observer = new MutationObserver(callback);
+observer.observe(document.body, {
+    childList: true, //子要素の追加/削除を監視
+    subtree: true, //子孫要素も監視対象にする
+});
