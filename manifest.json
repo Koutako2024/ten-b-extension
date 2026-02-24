@@ -1,0 +1,19 @@
+{
+    "manifest_version": 3,
+    "name": "TenBExtension",
+    "version": "0.0.1",
+    "description": "全ての数を100億にする。",
+    "icons": {
+        "256": "icon.png"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://*/*"
+            ],
+            "js": [
+                "main.js"
+            ]
+        }
+    ]
+}
